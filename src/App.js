@@ -1,5 +1,7 @@
 import logo from './logo.svg';
 import './App.css';
+import { PrimerComponente } from './componentes/PrimerComponente';
+import { Componente2 } from './componentes/Componente2';
 
 function App() {
   return (
@@ -7,8 +9,10 @@ function App() {
       <header className="App-header">
         <img src={logo} className="App-logo" alt="logo" />
         <p>
-          Edit <code>src/App.js</code> and save to reload.
+          Esta es la aplicacion de react
         </p>
+        <PrimerComponente/>
+        <Componente2/>
         <a
           className="App-link"
           href="https://reactjs.org"
